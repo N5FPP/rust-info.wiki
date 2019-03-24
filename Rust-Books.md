@@ -4,6 +4,8 @@
 * The Rust Core Library - https://doc.rust-lang.org/core/
 * The Rust Standard Library - https://doc.rust-lang.org/std/
 
+* The Edition Guide - https://doc.rust-lang.org/edition-guide/
+
 ## Embedded Rust documentation (https://docs.rust-embedded.org/)
 
 * The Embedded Rust Book - https://rust-embedded.github.io/book/
