@@ -11,3 +11,6 @@
 * The Embedded Rust Book - https://rust-embedded.github.io/book/
 
 * Crate svd2rust - https://docs.rs/svd2rust/
+
+* "Fearless concurrency in your microcontroller", Jorge Aparicio  
+  http://blog.japaric.io/fearless-concurrency
