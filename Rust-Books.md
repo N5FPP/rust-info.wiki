@@ -12,5 +12,7 @@
 
 * Crate svd2rust - https://docs.rs/svd2rust/
 
+### Other Embedded Rust
+
 * "Fearless concurrency in your microcontroller", Jorge Aparicio  
   http://blog.japaric.io/fearless-concurrency
